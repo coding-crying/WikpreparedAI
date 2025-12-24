@@ -1,0 +1,7 @@
+customtkinter
+packaging
+libzim
+strip-tags
+llama-cpp-python
+flet
+pywebview

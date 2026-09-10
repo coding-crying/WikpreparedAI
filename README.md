@@ -1,13 +1,13 @@
-# WikiPreparedAI — Offline Survival Assistant
+# WikiPreparedAI
 
 **Explore your offline Wikipedia library with a local AI model.**
 
-[![Status: experimental](https://img.shields.io/badge/status-experimental-amber)](https://github.com/coding-crying/WikpreparedAI)
+[![Status: experimental](https://img.shields.io/badge/status-experimental-d97706)](https://github.com/coding-crying/WikpreparedAI)
 [![Website](https://img.shields.io/badge/website-wikiprepared.com-15803d)](https://www.wikiprepared.com)
 
 [WikiPrepared USB builder](https://github.com/coding-crying/WikiPrepared) · [Report an issue](https://github.com/coding-crying/WikpreparedAI/issues)
 
-This is the public experimental AI companion to WikiPrepared: source code and build tools for a standalone assistant designed to travel with an offline knowledge library on a USB stick.
+An AI companion designed to travel with your offline knowledge library on a USB stick. Keep the articles and the model with you, rather than depending on a hosted chat service.
 
 ## Status
 
